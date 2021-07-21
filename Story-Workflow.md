@@ -22,3 +22,4 @@ This page explains the workflow for working on a single story, within PyCharm.
     - Create unit tests (first)
     - Implement code to pass tests.
     - Re-visit tests (ensure they cover appropriate percentage of functionality
+4. Work on story, making regular commits.  Use keyword interim to indicate that commit is non-working code (but to separate branch so that's fine).
