@@ -18,3 +18,7 @@ This page explains the workflow for working on a single story, within PyCharm.
     - DO Create change-list
     - DON'T shelve current changes
     - DO Create new branch from master
+3. Add at least the following tasks:
+    - Create unit tests (first)
+    - Implement code to pass tests.
+    - Re-visit tests (ensure they cover appropriate percentage of functionality
